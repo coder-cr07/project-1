@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tetris - Play</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <h1 class="title">Tetris</h1>
+      </header>
+
+      <main class="app-main">
+        <section class="game-panel">
+          <div id="board" class="board" aria-label="Tetris board"></div>
+        </section>
+
+        <section class="side-panel">
+          <div class="next-panel">
+            <h2 class="panel-title">Next</h2>
+            <div id="next" class="next-board" aria-label="Next piece preview"></div>
+          </div>
+
+          <div class="score-panel">
+            <h2 class="panel-title">Score</h2>
+            <div id="score" class="score-value">0</div>
+          </div>
+
+          <div class="info-panel">
+            <h2 class="panel-title">How to Play</h2>
+            <ul class="controls-list">
+              <li><span class="key">← / →</span> Move piece left / right</li>
+              <li><span class="key">↓</span> Soft drop</li>
+              <li><span class="key">↑</span> Rotate</li>
+              <li><span class="key">Space</span> Rotate</li>
+              <li><span class="key">R</span> Restart after game over</li>
+            </ul>
+          </div>
+
+          <div id="message" class="message" aria-live="polite"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+  </html>
+
